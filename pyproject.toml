@@ -181,6 +181,10 @@ doctest_optionflags = [
 ]
 testpaths = ["README.md", "dyceum", "docs", "docs-src", "helpers", "tests", "*.py"]
 
+[tool.ruff]
+extend-exclude = ["uv.lock"]
+force-exclude = true
+
 [tool.ruff.format]
 docstring-code-format = true
 docstring-code-line-length = "dynamic"
