@@ -24,19 +24,19 @@ repos:
       - id: end-of-file-fixer
         # See <https://docs.python.org/3/library/re.html#re.X>
         exclude: |
-          (?x)^(
-            docs/(
-              anydice-playground\.svg
-            )
-          )$
+          (?x)(
+            ^\.agents/|
+            ^\.claude/|
+            ^docs/anydice-playground\.svg$
+          )
       - id: trailing-whitespace
         # See <https://docs.python.org/3/library/re.html#re.X>
         exclude: |
-          (?x)^(
-            docs/(
-              anydice-playground\.svg
-            )
-          )$
+          (?x)(
+            ^\.agents/|
+            ^\.claude/|
+            ^docs/anydice-playground\.svg$
+          )
 
   - repo: meta
     hooks:
